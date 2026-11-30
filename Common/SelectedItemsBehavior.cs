@@ -23,8 +23,8 @@ public class SelectedItemsBehavior : Behavior<Selector>
 
 	protected override void OnDetaching()
 	{
-		base.OnDetaching();
 		AssociatedObject.SelectionChanged -= OnSelectionChanged;
+		base.OnDetaching();
 	}
 
 	private void OnSelectionChanged(object sender, SelectionChangedEventArgs e)

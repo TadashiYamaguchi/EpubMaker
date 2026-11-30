@@ -42,11 +42,11 @@ namespace EpubMaker
 
 		protected override void OnDetaching()
 		{
-			base.OnDetaching();
-
 			// ドラッグ＆ドロップにメソッド処理を解除
 			AssociatedObject.PreviewDragOver -= OnPreviewDragOver;
 			AssociatedObject.Drop -= OnDrop;
+
+			base.OnDetaching();
 		}
 
 		private void OnPreviewDragOver(object sender, DragEventArgs e)
