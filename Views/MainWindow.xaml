@@ -67,9 +67,9 @@
 		</Grid.RowDefinitions>
 
 		<!-- 巻リスト -->
-		<ListView Grid.Row="0" ItemsSource="{Binding Volumes}" SelectedItem="{Binding SelectedVolume, Mode=TwoWay}" SelectionMode="Extended" AllowDrop="True">
+		<ListView Grid.Row="0" ItemsSource="{Binding Volumes}" SelectedItem="{Binding SelectedVolume, Mode=TwoWay}" SelectionMode="Extended">
 			<i:Interaction.Behaviors>
-				<local:DragAndDropBehavior DropFiles="{Binding DropFiles, Mode=OneWayToSource}" AllowedExtensions=".zip,.rar,.epub"/>
+				<g:DragAndDropBehavior DropFiles="{Binding DropFiles, Mode=OneWayToSource}" AllowedExtensions=".zip,.rar,.epub"/>
 				<g:SelectedItemsBehavior SelectedItems="{Binding SelectedVolumes, Mode=OneWay}"/>
 			</i:Interaction.Behaviors>
 
